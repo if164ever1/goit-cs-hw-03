@@ -56,7 +56,7 @@ Before you begin, ensure you have the following installed:
 ### Step 1: Clone or Download the Project
 ```bash
 # If using git
-git clone <your-repository-url>
+git clone https://github.com/if164ever1/goit-cs-hw-03
 cd goit-cs-hw-03
 
 # Or simply navigate to your project folder
